@@ -1,7 +1,7 @@
 class DataCenter < Formula
   desc "基于Go+Vue 3/Vuetify的一体化数据中心管理面板，集成 FRP、OpenVPN、Proxmox VE、邮箱、Outlook、快速登录与权限管理"
   homepage "https://github.com/schlibra/data-center"
-  license "GPL-3.0"
+  license "GPL-3.0-only"
 
   on_macos do
     if Hardware::CPU.intel?

@@ -36,6 +36,6 @@ class DataCenter < Formula
   end
 
   test do
-    system "false"
+    assert_match version.to_s, shell_output("#{bin}/data-center version")
   end
 end
